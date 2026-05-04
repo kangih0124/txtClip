@@ -1,0 +1,21 @@
+[package]
+name = "txtclip"
+version = "0.1.0"
+description = "클립보드 노트 앱"
+authors = ["you"]
+edition = "2021"
+
+[lib]
+name = "txtclip_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["image-png"] }
+tauri-plugin-sql = { version = "2", features = ["sqlite"] }
+tauri-plugin-global-shortcut = "2"
+tauri-plugin-autostart = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

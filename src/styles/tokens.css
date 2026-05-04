@@ -1,0 +1,106 @@
+/* Design Tokens — clipboard-notes-ui-details.md v2 기준 */
+
+/* 스크롤바 숨김 (기능 유지, 시각적으로만 숨김) */
+*::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+/* 글로벌 리셋 */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+:root {
+  /* Color — Light */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f7f7f8;
+  --bg-elevated: #ffffff;
+  --bg-hover: #f0f0f2;
+  --bg-active: #e6e6ea;
+  --border: #e5e5e8;
+  --text-primary: #1a1a1a;
+  --text-secondary: #6b6b6f;
+  --text-tertiary: #9999a0;
+  --accent: #3b82f6;
+  --accent-hover: #2563eb;
+  --success: #10b981;
+  --danger: #ef4444;
+  --danger-hover: #dc2626;
+  --overlay: rgba(0, 0, 0, 0.4);
+
+  /* Spacing (8px grid) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  /* Radius */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-full: 9999px;
+
+  /* Shadow */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.12);
+
+  /* Motion */
+  --motion-fast: 100ms;
+  --motion-base: 150ms;
+  --motion-slow: 250ms;
+
+  /* Typography */
+  --font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Pretendard",
+    "Noto Sans KR", Roboto, Helvetica, Arial, sans-serif;
+}
+
+[data-theme="dark"] {
+  --bg-primary: #1a1a1c;
+  --bg-secondary: #141416;
+  --bg-elevated: #242428;
+  --bg-hover: #2a2a2e;
+  --bg-active: #33333a;
+  --border: #2e2e33;
+  --text-primary: #f0f0f2;
+  --text-secondary: #a8a8ae;
+  --text-tertiary: #6b6b72;
+  --accent: #60a5fa;
+  --accent-hover: #3b82f6;
+  --success: #34d399;
+  --danger: #f87171;
+  --danger-hover: #ef4444;
+  --overlay: rgba(0, 0, 0, 0.6);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg-primary: #1a1a1c;
+    --bg-secondary: #141416;
+    --bg-elevated: #242428;
+    --bg-hover: #2a2a2e;
+    --bg-active: #33333a;
+    --border: #2e2e33;
+    --text-primary: #f0f0f2;
+    --text-secondary: #a8a8ae;
+    --text-tertiary: #6b6b72;
+    --accent: #60a5fa;
+    --accent-hover: #3b82f6;
+    --success: #34d399;
+    --danger: #f87171;
+    --danger-hover: #ef4444;
+    --overlay: rgba(0, 0, 0, 0.6);
+  }
+}
